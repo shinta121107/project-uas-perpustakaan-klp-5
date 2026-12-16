@@ -22,11 +22,11 @@ Aplikasi ini membantu petugas perpustakaan untuk:
 ### Tangkapan layar
 | Menu utama | Kelola buku |
 |---|---|
-| ![Menu utama](docs/screenshots/menu-utama.png) | ![Kelola buku](docs/screenshots/kelola-buku.png) |
+| ![Menu utama](doc/screenshots/menu-utama.png) | ![Kelola buku](doc/screenshots/daftar-buku.png) |
 
 | Pinjam buku | Laporan |
 |---|---|
-| ![Pinjam buku](docs/screenshots/pinjam-buku.png) | ![Laporan](docs/screenshots/laporan.png) |
+| ![Pinjam buku](doc/screenshots/pinjam-buku.png) | ![Laporan](doc/screenshots/laporan-aktif.png) |
 
 ## Struktur basis data
 
@@ -171,7 +171,7 @@ perpustakaan-tui/
 
 ## Berkontribusi
 
-Setiap anggota bekerja di branch masing-masing dan menggabungkan lewat **Pull Request**. Dilarang push langsung ke `main`. Aturan lengkap (penamaan branch, pembagian file, format commit) ada di [`docs/BRANCH_RULES.md`](docs/BRANCH_RULES.md).
+Setiap anggota bekerja di branch masing-masing dan menggabungkan lewat **Pull Request**. Dilarang push langsung ke `main`. Aturan lengkap (penamaan branch, pembagian file, format commit) ada di [`docs/BRANCH_RULES.md`](doc/BRANCH_RULES.md).
 
 Ringkasnya:
 
@@ -189,7 +189,7 @@ Jangan pernah meng-commit file `config.py`.
 
 ## Dokumentasi
 
-- [Alur aplikasi](docs/ALUR_APLIKASI.md)
-- [Flowchart](docs/FLOWCHART.md)
-- [Aturan branch](docs/BRANCH_RULES.md)
+- [Alur aplikasi](doc/ALUR_APLIKASI.md)
+- [Flowchart](doc/FLOWCHART.md)
+- [Aturan branch](doc/BRANCH_RULES.md)
 - Skema database: `sql/schema.sql`
