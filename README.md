@@ -86,9 +86,9 @@ Script lengkap ada di folder `sql/`: `schema.sql` (DDL), `data.sql` (data sampel
 
 | Nama | Peran | Branch |
 |---|---|---|
-| (Shinta) | Database, laporan, koneksi | `feature/database` |
+| (Shinta) | Database, laporan, koneksi, dokumentasi | `feature/database` |
 | (Riana) | CRUD buku dan kategori, menu utama | `feature/buku` |
-| (DIvi) | CRUD anggota, peminjaman, dokumentasi | `feature/anggota-peminjaman` |
+| (DIvi) | CRUD anggota, peminjaman, | `feature/anggota-peminjaman` |
 
 ## Teknologi
 
