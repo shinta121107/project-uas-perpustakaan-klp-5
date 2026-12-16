@@ -1,5 +1,5 @@
-DROP DATABASE IF EXISTS perpustakaa;
-CREATE DATABASES perpustakaan CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+DROP DATABASE IF EXISTS perpustakaan;
+CREATE DATABASE perpustakaan CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE perpustakaan;
 
 CREATE TABLE kategori (
@@ -35,7 +35,7 @@ CREATE TABLE peminjaman (
     tgl_kembali DATE,
     status ENUM('dipinjam','dikembalikan') NOT NULL DEFAULT 'dipinjam',
     CONSTRAINT fk_pinjam_anggota
-        FOREIGN KEY (id_anggota) FREFERENCES anggota(id_anggota),
+        FOREIGN KEY (id_anggota) REFERENCES anggota(id_anggota),
     CONSTRAINT fk_pinjam_buku
         FOREIGN KEY (id_buku) REFERENCES buku(id_buku)
 ) ENGINE=InnoDB;

@@ -56,7 +56,7 @@ def kembalikan_buku():
     
     id_pinjam = input_angka("ID peminjaman yang dikembalikan: ", minimum=1)
     pinjam = ambil_satu(
-        "SELECT id_pinjam, id_anggota, id_buku FROM peminjaman WHERE id_pinjam = %s", (id_pinjam,)
+        "SELECT id_pinjam, id_buku, status FROM peminjaman WHERE id_pinjam = %s", (id_pinjam,)
     )
     if pinjam is None:
         print(" ! Data peminjaman tidak ditemukan.")
@@ -89,6 +89,6 @@ def menu_peminjaman():
             try:
                 pilihan[pilih][1]()
             except mysql.connector.Error as err:
-                print(f" ! Kesalahan database: {err}")
-            else:
-                print(" ! Pilihan tidak valid.")
+                print(f"  ! Kesalahan database: {err}")
+        else:
+            print("  ! Pilihan tidak valid.")

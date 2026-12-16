@@ -7,15 +7,14 @@ from laporan import menu_laporan
 from peminjaman import menu_peminjaman
 from util import judul
 
-MENU_UTAMA = [
+MENU_UTAMA = {
     "1" : ("Kelola Buku", menu_buku),
     "2" : ("Kelola Anggota", menu_anggota),
     "3" : ("Peminjaman & Pengembalian", menu_peminjaman),
     "4" : ("Laporan", menu_laporan)
-]
+}
 
 def cek_koneksi():
-    """Mengembalikan True jika MYSQL bisa dihubungi."""
     try:
         buat_koneksi().close()
         return True
